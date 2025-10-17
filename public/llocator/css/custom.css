@@ -1,0 +1,99 @@
+/*============================================================================================*/
+/* Your custom styles below */
+/*============================================================================================*/
+
+header.header_sticky {
+    padding: 25px 0 15px;
+}
+
+.listcols {
+    column-count: 4;
+}
+
+.listcols li {
+    line-height: 40px;
+}
+
+a.rev_link {
+    color: #333;
+}
+
+a.rev_link:hover {
+    color: #e74e84;
+}
+
+.hero_home.version_1 {
+    background: url('../img/justice.jpg');
+}
+
+#logo_home h1 a {
+    background: url('../img/logo.jpg') no-repeat;
+    background-size: 100%;
+    width: 225px;
+    height: 50px;
+    margin-top: -5px;
+}
+
+.box_list p,
+.strip_list p {
+    margin-bottom: 10px;
+}
+
+.box_list [class*=" icon-"]:before,
+.strip_list [class*=" icon-"]:before,
+.box_list [class^=icon-]:before,
+.strip_list [class^=icon-]:before {
+    margin-left: 0;
+}
+
+#sidebar h3 {
+    margin-bottom: 5px;
+    font-size: 15px;
+}
+
+.filter_wrap:not(:first-child) {
+    margin-top: 30px;
+}
+
+.filter_wrap #custom-search-input {
+    width: 100%;
+}
+
+.filter_wrap #custom-search-input .form-control {
+    padding-right: 45px;
+}
+
+#custom-search-input button {
+    position: absolute;
+    right: 0;
+    color: #fff;
+    top: 0;
+    border: 0;
+    padding: 8px 9px;
+    -webkit-border-radius: 0 3px 3px 0;
+    -moz-border-radius: 0 3px 3px 0;
+    -ms-border-radius: 0 3px 3px 0;
+    border-radius: 0 3px 3px 0;
+    background-color: #74d1c6;
+    z-index: 999;
+}
+
+.flex-se {
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.main-menu > ul > li > a {
+    padding: 8.5px 8px;
+}
+
+.main-menu > ul > li > a.btn_1 {
+    color: #fff;
+    padding: 8.5px 12px;
+}
+
+@media only screen and (min-width: 992px) {
+    .main-menu {
+        margin-top: -10px;
+    }
+}
